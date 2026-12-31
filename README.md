@@ -7,7 +7,7 @@ Everything runs on this machine. No account, no cloud, no network after the
 model download. There is no window, tray icon or notification. A few short
 sounds confirm what is happening, and the settings screen lives in the terminal.
 
-- Version: 1.3
+- Version: 1.4
 - Licence: PolyForm Noncommercial 1.0.0
 - Engine: whisper.cpp through `whisper-rs`
 - Repository: `TTP-VerbaQ`
@@ -39,22 +39,22 @@ sounds confirm what is happening, and the settings screen lives in the terminal.
 Arch and derivatives:
 
 ```sh
-sudo pacman -U verbaq-1.3-1-x86_64.pkg.tar.zst
+sudo pacman -U verbaq-1.4-1-x86_64.pkg.tar.zst
 ```
 
 Debian and Ubuntu:
 
 ```sh
-sudo apt install ./verbaq_1.3_amd64.deb
+sudo apt install ./verbaq_1.4_amd64.deb
 ```
 
 Fedora and other RPM systems:
 
 ```sh
-sudo dnf install ./verbaq-1.3-1.x86_64.rpm
+sudo dnf install ./verbaq-1.4-1.x86_64.rpm
 ```
 
-The package installs the binary, a menu entry, icons, one udev rule and one
+The package installs the binary, a menu entry, an icon, one udev rule and one
 modules-load entry. It starts nothing and changes no user setting.
 
 Log out and back in once after installing so the udev rule applies to your
@@ -226,7 +226,7 @@ LICENSE                PolyForm Noncommercial 1.0.0
 Cargo.toml             crate metadata
 src/                   application code
 assets/                desktop entry
-assets/icons/          icon master and PNG exports
+assets/icons/          single 512px PNG icon
 packaging/             package definitions and shared package files
   nfpm.yaml            deb, rpm and Arch definition
   common/              udev rule, modules entry, install scripts

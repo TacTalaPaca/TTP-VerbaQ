@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.4
+
+- Replaced the icon with the new freeform VerbaQ logo.
+- Switched to one 512px PNG icon and removed the per-size icon exports.
+- Renamed the desktop entry and autostart icon name to `verbaq`.
+
 ## 1.3
 
 - Replaced the generated tones with real sound sets. Material is the default,

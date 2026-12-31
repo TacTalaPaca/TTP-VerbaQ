@@ -31,7 +31,7 @@ settings screen.
 - Speech recognition uses whisper.cpp through `whisper-rs`.
 - No cloud, no account, no telemetry, no update checks.
 - The TUI is the only interface. Do not add a GUI toolkit.
-- Keep the package clean: one binary, desktop entry, icon set, udev rule,
+- Keep the package clean: one binary, desktop entry, one 512px icon, udev rule,
   modules-load entry and documentation. No service is enabled by the package.
 - The package manager owns system files. User files live only in the XDG
   directories and the optional autostart file.
@@ -48,7 +48,7 @@ LICENSE                PolyForm Noncommercial 1.0.0
 Cargo.toml             crate metadata and dependencies
 src/                   application code
 assets/                desktop entry
-assets/icons/          icon master and PNG exports
+assets/icons/          single 512px PNG icon
 packaging/             package definitions and shared package files
 scripts/               build, package and check scripts
 dist/                  binary, packages and checksums, ignored
@@ -58,6 +58,7 @@ target/                Cargo output, ignored
 - Keep generated output out of git.
 - Keep one source of truth for version, package names and descriptions.
 - `packaging/nfpm.yaml` installs only the files listed above.
+- Keep one 512px PNG icon in `assets/icons/verbaq.png`. Do not add per-size icon exports.
 - `packaging/` holds declarative package data. `scripts/` holds executables.
 - nfpm covers deb, rpm and Arch in one file. Do not split it into empty
   per-format folders.

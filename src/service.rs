@@ -97,7 +97,7 @@ pub fn autostart_enable() -> Result<()> {
          Name=VerbaQ\n\
          Comment=Local dictation service\n\
          Exec={executable} daemon\n\
-         Icon=verbaq-dictation\n\
+         Icon=verbaq\n\
          Terminal=false\n\
          NoDisplay=true\n\
          X-GNOME-Autostart-enabled=true\n"
